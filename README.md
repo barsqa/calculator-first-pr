@@ -1,6 +1,6 @@
 # Calculator
 
-A smal Python library with basic arithmetic functions: add, subtract, multiply, and divide.
+A small Python library with basic arithmetic functions: add, subtract, multiply, and divide.
 
 ## Usage
 
